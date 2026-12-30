@@ -1,18 +1,64 @@
-# 👋 Hi, I'm Aayush Kumar
+<div align="center">
 
-### 📊 Data Analyst | Data Engineer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:43305C,100:38476B&height=200&section=header&text=Aayush%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Data%20Analyst%20%7C%20Data%20Engineer%20%7C%20AI%20Agent%20Builder&descSize=18&descAlignY=58" width="100%" alt="Aayush Kumar: Data Analyst, Data Engineer, AI Agent Builder" />
 
-I'm a B.Tech Information Technology student (graduating 2027) interested in **Data Engineering, Data Analytics and AI Agents**. I enjoy building data pipelines, modeling data and creating agents that work with it.
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=22&color=00B4D8&center=true&vCenter=true&width=600&lines=Building+Data+Engineering+Pipelines" alt="Building Data Engineering Pipelines" />
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aayush-kumar-data)
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumaraayush2006@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aayushkumar171)
+
+</div>
 
 ---
 
-## 🧠 Areas of Interest
+### 🧑‍💻 Executive Summary
 
-- 🔄 ETL / ELT Pipelines
-- 🏗️ Lakehouse and Medallion Architecture
-- 🧱 Data Modeling and Warehousing
-- 📈 Data Analysis and Visualization
-- 🤖 AI Agents and LLM Integration
+I am a **B.Tech Information Technology student (graduating 2027)** seeking an entry-level **Data Analyst / Data Engineer** role. My projects focus on **ETL/ELT pipelines**, **lakehouse architecture**, **data modeling** and **AI agents**.
+
+- 🔭 **What I build:** Batch and real-time data pipelines, and agents that turn plain language into SQL.
+- 🧠 **Specialties:** PySpark, Databricks, dbt, Apache Airflow, Data Modeling (Star Schema, SCD Type 2), LangGraph.
+- 💬 **Ask me about:** Medallion architecture, Change Data Capture and safety checks for text-to-SQL.
+
+---
+
+### 🌟 Featured Flagship Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚡ [Real-Time Data Engineering Pipeline](https://github.com/aayushkumar171/realtime-data-engineering-pipeline)
+
+End-to-end real-time pipeline with Bronze, Silver and Gold architecture.
+
+`Kafka` `Databricks` `Airflow` `Docker` `MySQL`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🤖 [Multi-Agent Data Agent](https://github.com/aayushkumar171/Data_Agent_Project)
+
+Routes natural-language requests to SQL and ETL agents, with an LLM-based safety check before queries run.
+
+`Python` `LangGraph` `Gemini API` `MySQL` `Pandas`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🛒 Walmart Retail Lakehouse
+
+Retail data from AWS S3 into Databricks with CDC, processed through medallion layers, with 5 dbt models orchestrated by Airflow.
+
+`PySpark` `Delta Lake` `dbt` `Airflow` `AWS S3` `Docker`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -61,38 +107,8 @@ I'm a B.Tech Information Technology student (graduating 2027) interested in **Da
 
 ---
 
-## 🚀 What I'm Building
-
-Real-world data projects: pipelines that move and clean data, models that organise it, and AI agents that make it easier to query.
-
----
-
-## 📌 Featured Projects
-
-🔹 **Multi-Agent Data Agent (Text-to-SQL and ETL)**: A LangGraph system that routes natural-language requests to SQL and ETL agents, with an LLM-based safety check before queries run.
-`Python` `LangGraph` `Gemini API` `MySQL` `Pandas` `Pydantic`
-
-🔹 **Walmart Retail Lakehouse**: An end-to-end pipeline from AWS S3 into Databricks with CDC, Bronze, Silver and Gold layers, and 5 dbt models orchestrated by Airflow.
-`PySpark` `Databricks` `Delta Lake` `dbt` `Airflow` `Docker`
-
----
-
 ## 🏆 Leadership and Achievements
 
 - Former Club President: led the club team and organised campus events
 - Innovation Cell, Management Team: managed innovation programs and hackathons
 - Smart India Hackathon, Management Team: coordinated participating teams and event operations
-
----
-
-## 🤝 Let's Connect
-
-💻 **GitHub:** [aayushkumar171](https://github.com/aayushkumar171)
-
-🔗 **LinkedIn:** [aayush-kumar-data](https://linkedin.com/in/aayush-kumar-data)
-
-📧 **Email:** kumaraayush2006@gmail.com
-
----
-
-### 🚀 Keep Learning • Keep Building • Keep Innovating
