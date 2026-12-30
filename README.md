@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:43305C,100:38476B&height=200&section=header&text=Aayush%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Data%20Analyst%20%7C%20Data%20Engineer%20%7C%20AI%20Agent%20Builder&descSize=18&descAlignY=58" width="100%" alt="Aayush Kumar: Data Analyst, Data Engineer, AI Agent Builder" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:43305C,100:38476B&height=200&section=header&text=Aayush%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Data%20Analyst%20%7C%20Data%20Engineer%20%7C%20Agentic%20AI&descSize=18&descAlignY=58" width="100%" alt="Aayush Kumar: Data Analyst, Data Engineer, Agentic AI" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=22&color=00B4D8&center=true&vCenter=true&width=600&lines=Building+Data+Engineering+Pipelines" alt="Building Data Engineering Pipelines" />
 
